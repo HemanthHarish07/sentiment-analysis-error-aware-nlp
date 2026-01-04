@@ -9,9 +9,12 @@ from src.preprocessing import preprocess_corpus
 
 def load_data(path: str):
     df = pd.read_csv(path)
-    texts = df["review_text"].tolist()
-    labels = df["sentiment"].tolist()
+
+    texts = df["review"].tolist()
+    labels = df["label"].tolist()
+
     return df, texts, labels
+
 
 
 def evaluate(args):

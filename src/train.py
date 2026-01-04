@@ -14,9 +14,13 @@ def set_seed(seed: int = 42):
 
 def load_data(path: str):
     df = pd.read_csv(path)
-    texts = df["review_text"].tolist()
-    labels = df["sentiment"].tolist()
+
+    # Column mapping for Kaggle Amazon dataset
+    texts = df["review"].tolist()
+    labels = df["label"].tolist()
+
     return texts, labels
+
 
 
 def train(args):
