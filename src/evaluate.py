@@ -10,8 +10,8 @@ from src.preprocessing import preprocess_corpus
 def load_data(path: str):
     df = pd.read_csv(path)
 
-    texts = df["review"].tolist()
-    labels = df["label"].tolist()
+    texts = df["review_text"].tolist()
+    labels = df["class_index"].map({1: 0, 2: 1}).tolist()
 
     return df, texts, labels
 
