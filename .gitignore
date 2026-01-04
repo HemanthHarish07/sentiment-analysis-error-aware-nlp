@@ -1,0 +1,44 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# =====================
+# Virtual environments
+# =====================
+venv/
+.env/
+.envrc/
+
+# =====================
+# Jupyter
+# =====================
+.ipynb_checkpoints/
+
+# =====================
+# Data (never commit raw data)
+# =====================
+data/raw/
+data/processed/
+
+# =====================
+# Model artifacts
+# =====================
+models/
+*.joblib
+*.h5
+
+# =====================
+# Results (optional: keep images, ignore temp)
+# =====================
+results/tmp/
+results/*.log
+
+# =====================
+# OS
+# =====================
+.DS_Store
+Thumbs.db
