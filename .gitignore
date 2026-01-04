@@ -1,44 +1,26 @@
-# =====================
-# Python
-# =====================
+# Python & OS
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
+.DS_Store
+Thumbs.db
 
-# =====================
-# Virtual environments
-# =====================
+# Environments
 venv/
-.env/
-.envrc/
+.env
 
-# =====================
 # Jupyter
-# =====================
 .ipynb_checkpoints/
 
-# =====================
-# Data (never commit raw data)
-# =====================
-data/raw/
-data/processed/
+# Data (Ignore the files, but keep the folders)
+data/raw/*
+data/processed/*
+!data/**/README.md
 
-# =====================
-# Model artifacts
-# =====================
+# Models (Never commit large binaries)
 models/
 *.joblib
 *.h5
 
-# =====================
-# Results (optional: keep images, ignore temp)
-# =====================
+# Results
 results/tmp/
-results/*.log
-
-# =====================
-# OS
-# =====================
-.DS_Store
-Thumbs.db
+*.log
